@@ -1,1 +1,8 @@
-Download all files and put them into the same file. Click on the shortcut after downloading to open the project
+# Leo-s-Final-project
+Turn based turn based strategy game in which the units' health affects their behavior on top of how long they have to live. I have not thought of a game name yet.
+Uses unity and its language C#
+Download all files and put them into the same file. Click on the shortcut after downloading to open the project. I have a first veriosn of this
+repository that conatains the history of this project. I just couldn't submit it because there was a setting I needed to make when I create a
+repository for unity projects that I didin't know about
+
+The first repository: git@github.com:leolimarblerace2008129-web/Leo-s-Final-project.git
